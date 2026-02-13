@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mosquito Smash</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>🦟 Mosquito Smash</h1>
+
+    <div class="top-bar">
+      <span>Score: <b id="score">0</b></span>
+      <span>Time: <b id="time">30</b></span>
+    </div>
+
+    <button id="startBtn">Start Game</button>
+
+    <div id="game-area"></div>
+  </div>
+
+  <!-- ✅ Modal starts hidden -->
+  <div id="gameOverModal" class="hidden">
+    <div class="modal-content">
+      <h2>Game Over</h2>
+      <p>Your Score: <span id="finalScore"></span></p>
+      <button id="restartBtn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
